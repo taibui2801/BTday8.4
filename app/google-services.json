@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "651640254077",
+    "project_id": "btday84",
+    "storage_bucket": "btday84.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:651640254077:android:b451d2f3fdf82dd29acb14",
+        "android_client_info": {
+          "package_name": "com.example.btday84"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAmyCRI8WMbxYQQzYICY7AYzOMYU_T0bk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
